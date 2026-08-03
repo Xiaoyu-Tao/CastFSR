@@ -1,5 +1,4 @@
-# CastFSR:  A Fast–Slow–Reflect Agentic Reasoning Framework for
-Context-Aware Time Series Forecasting
+# CastFSR:  A Fast–Slow–Reflect Agentic Reasoning Framework for Context-Aware Time Series Forecasting
 
 CastFSR is a Fast--Slow--Reflect agentic forecasting framework for
 target-blind time-series prediction. It combines numerical forecast priors,
