@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">CastFSR experiment matrix</title>
+  <desc id="desc">The experiment matrix covers five long-term datasets, five short-term electricity price datasets, five predictors, and two CastFSR variants.</desc>
+  <rect width="960" height="360" fill="#fbfbfd"/>
+  <text x="48" y="56" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#18212f">Experiment Matrix</text>
+  <text x="48" y="84" font-family="Inter, Arial, sans-serif" font-size="14" fill="#536271">Dataset coverage and training variants encoded by this artifact.</text>
+
+  <g transform="translate(48,120)">
+    <rect width="250" height="178" rx="12" fill="#ffffff" stroke="#d5dce8"/>
+    <text x="22" y="36" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1f2937">Long-term tasks</text>
+    <text x="22" y="67" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">Lookback / horizon: 96 / 96</text>
+    <text x="22" y="102" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">ETTH1, ETTH2</text>
+    <text x="22" y="127" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">ETTM1, ETTM2</text>
+    <text x="22" y="152" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">Wind</text>
+  </g>
+
+  <g transform="translate(355,120)">
+    <rect width="250" height="178" rx="12" fill="#ffffff" stroke="#d5dce8"/>
+    <text x="22" y="36" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1f2937">Short-term tasks</text>
+    <text x="22" y="67" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">Lookback / horizon: 168 / 24</text>
+    <text x="22" y="102" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">DE, FR, NP</text>
+    <text x="22" y="127" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">BE, PJM</text>
+    <text x="22" y="152" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">Electricity price forecasting</text>
+  </g>
+
+  <g transform="translate(662,120)">
+    <rect width="250" height="178" rx="12" fill="#ffffff" stroke="#d5dce8"/>
+    <text x="22" y="36" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1f2937">Variants</text>
+    <text x="22" y="67" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">CastFSR-Zero: external LLM</text>
+    <text x="22" y="94" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">CastFSR-R1: Qwen3-4B</text>
+    <text x="22" y="121" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">Training: SFT + GRPO</text>
+    <text x="22" y="148" font-family="Inter, Arial, sans-serif" font-size="14" fill="#334155">Predictors: 5 route choices</text>
+  </g>
+</svg>

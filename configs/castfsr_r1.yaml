@@ -1,0 +1,38 @@
+model:
+  backbone: Qwen3-4B
+
+zero:
+  coordinator: DeepSeek-V4-Flash
+  temperature: 0.6
+  top_p: 0.7
+  max_output_length: 32768
+
+sft:
+  learning_rate: 2.0e-6
+  teacher: DeepSeek-V4-Flash
+  trajectory_scope: cross-domain
+
+rl:
+  algorithm: GRPO
+  learning_rate: 2.0e-7
+  global_batch_size: 128
+  group_size: 5
+  generation_temperature: 1.0
+  max_prompt_length: 20480
+  max_response_length: 6144
+
+hardware:
+  accelerator: Ascend NPU
+  devices: 16
+
+tasks:
+  long_term:
+    datasets: [ETTH1, ETTH2, ETTM1, ETTM2, Wind]
+    lookback: 96
+    horizon: 96
+  short_term:
+    datasets: [DE, FR, NP, BE, PJM]
+    lookback: 168
+    horizon: 24
+
+predictors: [arima, dlinear, patchtst, itransformer, chronos2]

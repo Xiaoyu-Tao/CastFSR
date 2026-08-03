@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Unified predictor service</title>
+  <desc id="desc">The agent sends a time series request to a unified predictor service that can call ARIMA, DLinear, PatchTST, iTransformer, or Chronos2.</desc>
+  <rect width="960" height="300" fill="#f8fafc"/>
+  <text x="50" y="54" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Unified Numerical Predictor Service</text>
+  <text x="50" y="82" font-family="Inter, Arial, sans-serif" font-size="14" fill="#52606d">A single FastAPI endpoint keeps the agent workflow independent from predictor-specific loading details.</text>
+
+  <rect x="54" y="125" width="184" height="84" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="82" y="160" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Agent request</text>
+  <text x="82" y="185" font-family="Inter, Arial, sans-serif" font-size="13" fill="#475569">timestamps, values, horizon</text>
+
+  <rect x="348" y="112" width="220" height="110" rx="14" fill="#e9f5f2" stroke="#98c1b9"/>
+  <text x="387" y="151" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#14342b">FastAPI service</text>
+  <text x="385" y="178" font-family="Inter, Arial, sans-serif" font-size="13" fill="#263238">recipe.time_series_forecast</text>
+  <text x="413" y="197" font-family="Inter, Arial, sans-serif" font-size="13" fill="#263238">model_server.py</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#1f2937">
+    <rect x="674" y="98" width="104" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="706" y="123">ARIMA</text>
+    <rect x="802" y="98" width="104" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="830" y="123">DLinear</text>
+    <rect x="674" y="154" width="104" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="703" y="179">PatchTST</text>
+    <rect x="802" y="154" width="104" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="824" y="179">iTransformer</text>
+    <rect x="738" y="210" width="104" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="765" y="235">Chronos2</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#264653"/>
+    </marker>
+  </defs>
+  <line x1="250" y1="167" x2="332" y2="167" stroke="#264653" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="584" y1="167" x2="654" y2="167" stroke="#264653" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>
